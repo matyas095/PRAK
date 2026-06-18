@@ -1,0 +1,52 @@
+{
+  "name": "prak",
+  "version": "0.0.1",
+  "productName": "Karl",
+  "description": "FJFI Praktika",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package-linux": "electron-builder --linux dir",
+    "package-win": "electron-builder --windows dir",
+    "package-mac": "electron-builder --mac dir",
+    "package-all": "electron-builder --mwl dir"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.2",
+    "electron": "^42.4.0",
+    "electron-builder": "^26.15.3",
+    "electron-packager": "^17.1.2"
+  },
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  },
+  "build": {
+    "appId": "com.Karl.What",
+    "executableName": "Praktika - Statistika Tool věc",
+    "asar": true,
+    "directories": {
+      "output": "release-builds"
+    },
+    "linux": {
+      "target": [
+        "dir"
+      ],
+      "icon": "assets/imgs/temp-icon.png"
+    },
+    "win": {
+      "target": [
+        "dir"
+      ],
+      "icon": "assets/icons/win/icon.ico"
+    },
+    "mac": {
+      "target": [
+        "dir"
+      ],
+      "icon": "assets/icons/mac/icon.icns"
+    }
+  }
+}
